@@ -1,0 +1,1 @@
+Esse projeto tem como base a exploração e anaálise a respeito da Seleção Brasileira a partir de 1970, foi utilizado Python para extrair dados da API e limpeza de dados, assim como PowerBI para tratamento de visualização.
